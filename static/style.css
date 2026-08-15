@@ -1,0 +1,845 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background: #fff1f3;
+
+    font-family: "Comic Sans MS", cursive, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+
+/* MAIN BOX */
+
+.container {
+    width: 520px;
+
+    text-align: center;
+
+    background: rgba(255, 248, 248, 0.75);
+
+    padding: 55px 45px;
+
+    border-radius: 30px;
+
+    border: 2px dashed #d98296;
+
+    box-shadow: 0 8px 25px rgba(170, 70, 90, 0.12);
+
+    position: relative;
+
+    z-index: 5;
+}
+
+
+/* TITLE */
+
+h1 {
+    color: #a9435b;
+
+    font-size: 38px;
+
+    margin-bottom: 12px;
+}
+
+
+/* QUESTION */
+
+.question {
+    color: #70404b;
+
+    font-size: 21px;
+
+    margin-bottom: 35px;
+}
+
+
+/* BUTTONS */
+
+button {
+    display: block;
+
+    width: 270px;
+
+    margin: 18px auto;
+
+    padding: 14px 20px;
+
+    border: 2px dashed #c66b7d;
+
+    border-radius: 18px;
+
+    background: #fffafa;
+
+    color: #743b4b;
+
+    font-family: inherit;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+/* BUTTON HOVER */
+
+button:hover {
+    transform: rotate(-1deg) scale(1.03);
+
+    background: #ffe1e7;
+
+    border-color: #a9435b;
+}
+
+
+/* RESPONSE */
+
+.message {
+    color: #a9435b;
+
+    font-size: 23px;
+
+    line-height: 1.5;
+
+    margin: 25px;
+}
+
+
+/* CONTINUE */
+
+.continue {
+    margin-top: 30px;
+
+    font-weight: bold;
+
+    background: #fff0f3;
+}
+
+
+/* DECORATIONS */
+
+.doodle {
+    position: absolute;
+
+    z-index: 2;
+
+    pointer-events: none;
+}
+
+
+/* FLOWERS */
+
+.poppy {
+    width: 135px;
+
+    top: 30px;
+
+    left: 25px;
+
+    transform: rotate(-12deg);
+}
+
+
+.peony {
+    width: 150px;
+
+    bottom: 15px;
+
+    right: 25px;
+
+    transform: rotate(8deg);
+}
+
+
+.dahlia {
+    width: 145px;
+
+    top: 25px;
+
+    right: 35px;
+
+    transform: rotate(10deg);
+}
+
+
+/* HEARTS */
+
+.hearts {
+    width: 110px;
+
+    bottom: 35px;
+
+    left: 30px;
+
+    transform: rotate(-8deg);
+}
+
+
+.pink-heart {
+    width: 80px;
+
+    top: 155px;
+
+    left: 70px;
+
+    transform: rotate(12deg);
+}
+
+
+/* SPIRAL */
+
+.spiral {
+    width: 100px;
+
+    bottom: 80px;
+
+    right: 170px;
+
+    opacity: 0.65;
+
+    transform: rotate(20deg);
+}
+
+
+/* LITTLE STARS */
+
+.stars {
+    position: absolute;
+
+    top: 90px;
+
+    right: 180px;
+
+    color: #d89b42;
+
+    font-size: 23px;
+
+    letter-spacing: 5px;
+
+    transform: rotate(-8deg);
+
+    z-index: 1;
+}
+
+
+/* SILLY LITTLE EYES */
+
+.silly-eyes {
+    position: absolute;
+
+    bottom: 145px;
+
+    left: 180px;
+
+    color: #b75b70;
+
+    font-size: 28px;
+
+    transform: rotate(-8deg);
+
+    z-index: 2;
+}
+/* SCATTERED DECORATIONS */
+
+.doodle,
+.stars,
+.silly-eyes {
+    position: absolute;
+    pointer-events: none;
+}
+
+/* FLOWERS */
+
+.poppy1 {
+    width: 100px;
+    top: 8%;
+    left: 4%;
+}
+
+.poppy2 {
+    width: 90px;
+    top: 54%;
+    left: 10%;
+}
+
+.peony1 {
+    width: 105px;
+    top: 7%;
+    right: 4%;
+}
+
+.peony2 {
+    width: 90px;
+    bottom: 12%;
+    right: 8%;
+}
+
+.dahlia1 {
+    width: 105px;
+    top: 58%;
+    right: 17%;
+}
+
+
+/* HEARTS */
+
+.hearts1 {
+    width: 90px;
+    bottom: 10%;
+    left: 5%;
+}
+
+.hearts2 {
+    width: 80px;
+    top: 27%;
+    right: 9%;
+}
+
+.pinkheart1 {
+    width: 70px;
+    top: 23%;
+    left: 16%;
+}
+
+.pinkheart2 {
+    width: 65px;
+    bottom: 27%;
+    right: 24%;
+}
+
+
+/* SPIRALS */
+
+.spiral1 {
+    width: 75px;
+    bottom: 9%;
+    right: 25%;
+}
+
+.spiral2 {
+    width: 65px;
+    top: 34%;
+    left: 23%;
+}
+
+
+/* STARS */
+
+.stars1 {
+    top: 17%;
+    right: 20%;
+}
+
+.stars2 {
+    bottom: 24%;
+    left: 28%;
+}
+
+
+/* SILLY EYES */
+
+.eyes1 {
+    top: 32%;
+    left: 7%;
+}
+
+.eyes2 {
+    bottom: 18%;
+    right: 7%;
+}
+
+/* =========================
+   PART 3 - LETTER
+   ========================= */
+
+.letter-scene {
+    position: relative;
+
+    width: 560px;
+    height: 1000px;
+
+    margin: auto;
+}
+
+
+/* =========================
+   LETTER PAPER
+   ========================= */
+
+.letter-paper {
+
+    position: absolute;
+
+    width: 440px;
+    height: 960px;
+
+    left: 60px;
+    top: 220px;
+
+    padding: 50px 55px;
+
+    box-sizing: border-box;
+
+    background: #fffdf5;
+
+    border: 1px solid #eadfd2;
+
+    box-shadow:
+        0 8px 20px rgba(120, 70, 80, 0.16);
+
+    transform: rotate(-3deg);
+
+    z-index: 1;
+
+    opacity: 0;
+}
+
+
+/* Letter writing */
+
+.letter-paper p {
+
+    color: #70404b;
+
+    font-family: "Comic Sans MS", cursive, sans-serif;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    text-align: left;
+
+}
+
+
+.letter-title {
+
+    color: #a9435b !important;
+
+    text-align: center !important;
+
+    font-size: 25px !important;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =========================
+   ENVELOPE
+   ========================= */
+
+.envelope {
+
+    position: absolute;
+
+    width: 470px;
+    height: 300px;
+
+    left: 45px;
+    top: 320px;
+
+    background: #f8cbd6;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 12px 25px rgba(130, 65, 80, 0.18);
+
+    z-index: 4;
+
+    cursor: pointer;
+
+    transition: transform 0.25s ease;
+
+    overflow: hidden;
+}
+
+
+/* little hover */
+
+.envelope:hover {
+
+    transform: translateY(-4px) rotate(-1deg);
+
+}
+
+
+/* =========================
+   ENVELOPE FOLDS
+   ========================= */
+
+.envelope::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 310px;
+    height: 310px;
+
+    left: -55px;
+    bottom: -185px;
+
+    background: #f4bccb;
+
+    transform: rotate(45deg);
+
+    z-index: 2;
+
+}
+
+
+.envelope::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 310px;
+    height: 310px;
+
+    right: -55px;
+    bottom: -185px;
+
+    background: #f4bccb;
+
+    transform: rotate(45deg);
+
+    z-index: 2;
+
+}
+
+
+/* =========================
+   FLAP
+   ========================= */
+
+.envelope-flap {
+
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    left: 0;
+    top: 0;
+
+    border-left: 220px solid transparent;
+    border-right: 220px solid transparent;
+    border-top: 145px solid #efaebe;
+
+    transform-origin: top center;
+
+    z-index: 7;
+
+    transition: transform 0.7s ease;
+
+}
+
+
+/* =========================
+   ENVELOPE FRONT
+   ========================= */
+
+.envelope-front {
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 72%;
+
+    background: #f8cbd6;
+
+    clip-path: polygon(
+        0 0,
+        50% 58%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    z-index: 6;
+
+}
+
+
+/* =========================
+   ENVELOPE TEXT
+   ========================= */
+
+.envelope-text {
+
+    position: absolute;
+
+    bottom: 35px;
+
+    width: 100%;
+
+    text-align: center;
+
+    color: #a9435b;
+
+    font-size: 20px;
+
+    z-index: 8;
+
+}
+
+
+/* =========================
+   TAP MESSAGE
+   ========================= */
+
+.tap-message {
+
+    position: absolute;
+
+    bottom: 40px;
+
+    width: 100%;
+
+    text-align: center;
+
+    color: #a9435b;
+
+    font-size: 18px;
+
+}
+
+
+/* =========================
+   OPEN ANIMATION
+   ========================= */
+
+
+/* flap opens */
+
+.letter-scene.opened .envelope-flap {
+
+    transform: rotateX(180deg);
+
+}
+
+
+/* paper comes out */
+
+.letter-scene.opened .letter-paper {
+
+    animation:
+        paperPullOut 1.4s ease forwards,
+        paperMoveForward 0.8s ease 1.4s forwards;
+
+}
+
+
+/* paper movement */
+
+@keyframes paperPullOut {
+
+    0% {
+        top: 250px;
+        opacity: 0;
+    }
+
+    100% {
+        top: -80px;
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes paperMoveForward {
+
+    0% {
+
+        z-index: 1;
+
+        transform: rotate(-3deg);
+
+    }
+
+    100% {
+
+        z-index: 10;
+
+        transform: rotate(-2deg) translateY(-10px);
+
+    }
+
+}
+/* =========================
+   PART 4 - FINAL PAGE
+   ========================= */
+
+.final-container {
+
+    width: 520px;
+
+    text-align: center;
+
+    background: rgba(255, 248, 248, 0.75);
+
+    padding: 55px 45px;
+
+    border-radius: 30px;
+
+    border: 2px dashed #d98296;
+
+    box-shadow: 0 8px 25px rgba(170, 70, 90, 0.12);
+
+    position: relative;
+
+    z-index: 5;
+}
+
+
+/* FINAL QUESTION */
+
+.final-question h1 {
+
+    color: #a9435b;
+
+    font-size: 38px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.final-question p {
+
+    color: #70404b;
+
+    font-size: 22px;
+
+    margin-bottom: 35px;
+
+}
+
+
+/* FINAL MESSAGE */
+
+.final-message {
+
+    color: #a9435b;
+
+    font-size: 25px;
+
+    line-height: 1.6;
+
+}
+
+
+/* FINAL BUTTONS */
+
+.final-container button {
+
+    width: 320px;
+
+}
+
+
+/* LITTLE APPEARANCE */
+
+.final-container {
+
+    animation: finalAppear 0.8s ease;
+
+}
+
+
+@keyframes finalAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.95);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+/* =========================
+   CLOSE LETTER BUTTON
+   ========================= */
+
+.close-letter {
+
+    position: absolute;
+
+    bottom: 25px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 230px;
+
+    margin: 0;
+
+    z-index: 20;
+
+}
+
+
+/* =========================
+   ENVELOPE FLY AWAY
+   ========================= */
+
+.letter-scene.closing {
+
+    animation: envelopeFlyAway 1.2s ease forwards;
+
+}
+
+
+@keyframes envelopeFlyAway {
+
+    0% {
+
+        transform: scale(1) rotate(0deg);
+
+        opacity: 1;
+
+    }
+
+    25% {
+
+        transform: scale(1.05) rotate(-3deg);
+
+    }
+
+    100% {
+
+        transform:
+            translate(700px, -500px)
+            rotate(20deg)
+            scale(0.5);
+
+        opacity: 0;
+
+    }
+
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>hieee pop :3</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <!-- Decorations -->
+
+<!-- Flowers -->
+<img src="{{ url_for('static', filename='images/poppies.png') }}" class="doodle poppy poppy1">
+<img src="{{ url_for('static', filename='images/peony.png') }}" class="doodle peony peony1">
+<img src="{{ url_for('static', filename='images/dahlia.png') }}" class="doodle dahlia dahlia1">
+
+<img src="{{ url_for('static', filename='images/poppies.png') }}" class="doodle poppy poppy2">
+<img src="{{ url_for('static', filename='images/peony.png') }}" class="doodle peony peony2">
+
+<!-- Hearts -->
+<img src="{{ url_for('static', filename='images/rough_hearts.png') }}" class="doodle hearts hearts1">
+<img src="{{ url_for('static', filename='images/pink_heart.png') }}" class="doodle pink-heart pinkheart1">
+
+<img src="{{ url_for('static', filename='images/rough_hearts.png') }}" class="doodle hearts hearts2">
+<img src="{{ url_for('static', filename='images/pink_heart.png') }}" class="doodle pink-heart pinkheart2">
+
+<!-- Spirals -->
+<img src="{{ url_for('static', filename='images/spiral.png') }}" class="doodle spiral spiral1">
+<img src="{{ url_for('static', filename='images/spiral.png') }}" class="doodle spiral spiral2">
+
+<!-- Stars -->
+<div class="stars stars1">✦　⋆　✧　✦</div>
+<div class="stars stars2">✧　⋆　✦</div>
+
+<!-- Silly eyes -->
+<div class="silly-eyes eyes1">◉ 〰 ◉</div>
+<div class="silly-eyes eyes2">◉ 〰 ◉</div>
+
+    <div class="letter-scene" id="letterScene">
+
+        <!-- THE LETTER -->
+        <div class="letter-paper">
+
+            <p class="letter-title">for you ig ヾ(^▽^*)))</p>
+
+            <p>
+                HIEEEEE pop (≧∇≦)ﾉ,
+            </p>
+
+            <p>
+                okay so...LIKE
+            </p>
+
+            <p>
+                soo uhhh i lowk THINK hoina ki...tht your my crush??🤔 LMAO U KNOW TOO😭😭. type shit. aba i know we arent close and all and yea..tara id js like..YK???😭😭 get to know you more since like um IDK yours sooooooo interesting???😭😭😭😭 IN A GOOD WAY K I SWEAR TRUSTTT😝 like your so sweet huncha ni?? ani ig considerate🙄😒 of aru ko feelings and thts js soo..YEA😭 UHHHHHHHHHHHHHHHHHHHHHH SO what im tryna say is ilikeyou ani would like the chance to get to know u more^^ COMPLETELY UP TO YOU BTW. NO PRESSURE AT ALL BTW😭. only if your down for it. like i said IT IS UNDERSTANDABLE if its a no. since uhhh im yugs ex😭😭 orr you dont see me like tht orr ur js not into dating TYPE SHIT. UPTO YOU OF COURSE ^^ think abt it maybe...or NOT. i hope i didnt make this awkward between us😭 uhh yea have a good day.
+            </p>
+
+            <p>
+                — song o(^▽^)o
+            </p>
+
+        </div>
+        
+
+
+        <!-- THE ENVELOPE -->
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-flap"></div>
+
+            <div class="envelope-front"></div>
+
+            <p class="envelope-text">read?</p>
+
+        </div>
+
+    </div>
+    <button class="close-letter" id="closeLetter">
+    CLOSE LETTER ♡
+</button>
+
+
+    <p class="tap-message" id="tapMessage">
+        tap the envelope 
+    </p>
+
+
+    <script>
+
+    const envelope = document.getElementById("envelope");
+    const letterScene = document.getElementById("letterScene");
+    const tapMessage = document.getElementById("tapMessage");
+    const closeLetter = document.getElementById("closeLetter");
+
+
+    envelope.addEventListener("click", function() {
+
+        letterScene.classList.add("opened");
+
+        tapMessage.textContent = "♡";
+
+    });
+
+
+    closeLetter.addEventListener("click", function() {
+
+        letterScene.classList.add("closing");
+
+        setTimeout(function() {
+
+            window.location.href = "/part4";
+
+        }, 1200);
+
+    });
+
+</script>
+
+</body>
+
+</html>
